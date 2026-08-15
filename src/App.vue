@@ -10,24 +10,19 @@ const sections = ['about', 'research', 'publications', 'contact']
 let revealObserver
 let frameId
 
-function updatePageEffects(event) {
+function updateScrollProgress() {
   if (frameId) return
   frameId = requestAnimationFrame(() => {
     const root = document.documentElement
     const maxScroll = root.scrollHeight - window.innerHeight
     root.style.setProperty('--scroll-progress', maxScroll > 0 ? window.scrollY / maxScroll : 0)
-    if (event?.type === 'pointermove') {
-      root.style.setProperty('--pointer-x', `${event.clientX}px`)
-      root.style.setProperty('--pointer-y', `${event.clientY}px`)
-    }
     frameId = undefined
   })
 }
 
 onMounted(() => {
-  updatePageEffects()
-  window.addEventListener('scroll', updatePageEffects, { passive: true })
-  window.addEventListener('pointermove', updatePageEffects, { passive: true })
+  updateScrollProgress()
+  window.addEventListener('scroll', updateScrollProgress, { passive: true })
   revealObserver = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
@@ -40,8 +35,7 @@ onMounted(() => {
 })
 
 onBeforeUnmount(() => {
-  window.removeEventListener('scroll', updatePageEffects)
-  window.removeEventListener('pointermove', updatePageEffects)
+  window.removeEventListener('scroll', updateScrollProgress)
   if (frameId) cancelAnimationFrame(frameId)
   revealObserver?.disconnect()
 })
@@ -50,7 +44,7 @@ function toggleLanguage() { language.value = language.value === 'en' ? 'zh' : 'e
 </script>
 
 <template>
-  <div class="scroll-progress" aria-hidden="true"></div><div class="signal-cursor" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
   <header class="site-header"><nav class="nav-wrap" aria-label="Primary navigation">
     <a class="wordmark" href="#about">{{ language === 'en' ? 'JJ' : '蒋' }}<span></span></a>
     <div class="nav-links" :class="{ open: menuOpen }"><a v-for="(section, index) in sections" :key="section" :href="`#${section}`" @click="menuOpen = false">{{ t.nav[index] }}</a></div>
