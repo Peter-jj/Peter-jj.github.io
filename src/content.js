@@ -5,97 +5,63 @@ export const profile = {
   institution: 'Xi’an Jiaotong-Liverpool University',
   email: 'jun.jiang25@student.xjtlu.edu.cn',
   scholar: 'https://scholar.google.com/citations?user=rMBZtyoAAAAJ&hl=en',
-  lab: 'https://xiongsongge.github.io/great-lab-preview/#/'
+  lab: 'https://xiongsongge.github.io/great-lab-preview/#/',
+  github: 'https://github.com/great-ISAC'
 }
+
+const reviewerItems = [
+  { name: 'IEEE International Conference on Communications (ICC)', url: 'https://icc2026.ieee-icc.org/' },
+  { name: 'IEEE Transactions on Wireless Communications (TWC)', url: 'https://www.comsoc.org/publications/journals/ieee-twc' },
+  { name: 'IEEE Journal of Selected Topics in Signal Processing (JSTSP)', url: 'https://signalprocessingsociety.org/publications-resources/ieee-journal-selected-topics-signal-processing' }
+]
 
 export const content = {
   en: {
-    nav: ['About', 'Research', 'Publications', 'Contact'],
-    role: 'Researcher in Wireless Intelligence',
+    nav: ['About', 'Research', 'Publications', 'Service', 'Contact'],
+    role: 'Wireless Intelligence · Channel Foundation Models',
     affiliation: 'Xi’an Jiaotong-Liverpool University',
-    intro: 'I study foundation models for wireless channels and intelligent communication systems.',
-    bio: 'My recent research explores channel foundation models, MIMO channel modeling, integrated sensing and communication, wireless positioning, and AI-RAN.',
-    profileTitle: 'At a glance',
-    profileItems: ['Wireless Communications', 'Channel Foundation Models', 'AI-RAN'],
-    researchEyebrow: 'Research overview',
-    researchTitle: 'From channel data to general-purpose wireless intelligence.',
-    researchLead: 'My work investigates how transferable representations and foundation-model methods can support multiple communication tasks, scenarios, and signal domains.',
+    intro: 'Developing generalizable intelligence for wireless communication and sensing.',
+    bio: 'Research spans channel foundation models, MIMO channel learning, integrated sensing and communication, wireless positioning, and AI-native RAN.',
+    profileTitle: 'Research focus',
+    profileItems: ['Channel foundation models', 'MIMO channel intelligence', 'Integrated sensing & communication'],
+    researchEyebrow: 'Research',
+    researchTitle: 'Reusable representations for intelligent wireless systems.',
+    researchLead: 'Learning transferable channel representations that connect wireless data with communication and sensing tasks.',
     researchAreas: [
-      { title: 'Channel Foundation Models', text: 'Pre-training and representation learning for reusable channel knowledge across tasks and deployment conditions.' },
-      { title: 'Channel Modeling & Extrapolation', text: 'Learning the structure of MIMO and time-varying channels for prediction, reconstruction, and generalization.' },
-      { title: 'AI-native 6G Systems', text: 'Connecting communication, sensing, positioning, simulation, and multi-task learning within unified intelligent systems.' }
+      { title: 'Channel foundation models', text: 'Self-supervised pre-training for transferable channel representations.' },
+      { title: 'Channel modeling & extrapolation', text: 'Prediction and reconstruction of MIMO and time-varying channels.' },
+      { title: 'AI-native 6G systems', text: 'Unified learning across communication, sensing, positioning, and resource control.' }
     ],
-    scholar: 'Google Scholar',
-    lab: 'GREAT Lab',
-    publicationsEyebrow: 'Selected publications',
-    publicationsTitle: 'Recent work',
-    viewOnScholar: 'View full profile',
-    contactEyebrow: 'Contact',
-    contactTitle: 'Research and collaboration',
-    email: 'Email',
-    footer: 'Jun Jiang · Wireless Intelligence',
-    menu: 'Open navigation',
-    close: 'Close navigation'
+    architectureEyebrow: 'Concept',
+    architectureTitle: 'From wireless data to general-purpose intelligence',
+    architectureCaption: 'One learned representation, adapted across physical-layer tasks and deployment scenarios.',
+    architectureNodes: ['Multi-domain channel data', 'Wireless foundation model', 'Task adaptation'],
+    tasks: ['Prediction & extrapolation', 'Sensing & positioning', 'Network optimization'],
+    scholar: 'Google Scholar', lab: 'GREAT Lab', github: 'GitHub / great-ISAC',
+    publicationsEyebrow: 'Publications', publicationsTitle: 'Selected work', viewOnScholar: 'All publications',
+    paper: 'Paper', code: 'Code',
+    serviceEyebrow: 'Academic service', serviceTitle: 'Professional service', serviceLead: 'Peer reviewer for leading IEEE venues in wireless communications and signal processing.',
+    reviewerItems,
+    contactEyebrow: 'Contact', contactTitle: 'Research and collaboration', email: 'Email',
+    footer: 'Jun Jiang · Wireless Intelligence', menu: 'Open navigation', close: 'Close navigation'
   },
   zh: {
-    nav: ['关于', '研究', '代表论文', '联系'],
-    role: '无线智能方向研究者',
-    affiliation: '西交利物浦大学',
-    intro: '研究面向无线信道与智能通信系统的基础模型。',
-    bio: '近期研究聚焦信道基础模型、MIMO 信道建模、通信感知一体化、无线定位与 AI-RAN。',
-    profileTitle: '个人信息',
-    profileItems: ['无线通信', '信道基础模型', 'AI-RAN'],
-    researchEyebrow: '研究概述',
-    researchTitle: '从信道数据走向通用无线智能。',
-    researchLead: '研究可迁移表征与基础模型方法，探索其如何服务于不同通信任务、部署场景与信号域。',
-    researchAreas: [
-      { title: '信道基础模型', text: '通过预训练与表征学习，提取可跨任务、跨部署条件复用的信道知识。' },
-      { title: '信道建模与外推', text: '学习 MIMO 与时变信道的内在结构，用于预测、重建与跨场景泛化。' },
-      { title: 'AI 原生 6G 系统', text: '在统一智能系统中连接通信、感知、定位、仿真与多任务学习。' }
-    ],
-    scholar: 'Google Scholar',
-    lab: 'GREAT 实验室',
-    publicationsEyebrow: '代表论文',
-    publicationsTitle: '近期研究成果',
-    viewOnScholar: '查看完整主页',
-    contactEyebrow: '联系',
-    contactTitle: '研究与合作',
-    email: '邮箱',
-    footer: 'Jun Jiang · 无线智能',
-    menu: '打开导航',
-    close: '关闭导航'
+    nav: ['关于', '研究', '论文', '学术服务', '联系'], role: '无线智能 · 信道基础模型', affiliation: '西交利物浦大学',
+    intro: '面向无线通信与感知，构建具有泛化能力的智能模型。', bio: '研究聚焦信道基础模型、MIMO 信道学习、通信感知一体化、无线定位与 AI 原生 RAN。',
+    profileTitle: '研究重点', profileItems: ['信道基础模型', 'MIMO 信道智能', '通信感知一体化'], researchEyebrow: '研究', researchTitle: '面向智能无线系统的可复用表征。',
+    researchLead: '学习可迁移的信道表征，连接无线数据与通信、感知任务。',
+    researchAreas: [{ title: '信道基础模型', text: '通过自监督预训练获得可迁移的信道表征。' }, { title: '信道建模与外推', text: '面向 MIMO 与时变信道的预测和重建。' }, { title: 'AI 原生 6G 系统', text: '统一学习通信、感知、定位与资源控制。' }],
+    architectureEyebrow: '概念框架', architectureTitle: '从无线数据到通用智能', architectureCaption: '学习统一表征，并适配不同物理层任务与部署场景。', architectureNodes: ['多域信道数据', '无线基础模型', '任务适配'], tasks: ['预测与外推', '感知与定位', '网络优化'],
+    scholar: 'Google Scholar', lab: 'GREAT 实验室', github: 'GitHub / great-ISAC', publicationsEyebrow: '论文', publicationsTitle: '代表成果', viewOnScholar: '全部论文', paper: '论文', code: '代码',
+    serviceEyebrow: '学术服务', serviceTitle: '专业服务', serviceLead: '担任无线通信与信号处理领域 IEEE 会议及期刊审稿人。', reviewerItems,
+    contactEyebrow: '联系', contactTitle: '研究与合作', email: '邮箱', footer: 'Jun Jiang · 无线智能', menu: '打开导航', close: '关闭导航'
   }
 }
 
 export const publications = [
-  {
-    year: '2025',
-    title: 'A MIMO wireless channel foundation model via CIR-CSI consistency',
-    authors: 'J. Jiang, W. Yu, Y. Li, Y. Gao, S. Xu',
-    venue: 'IEEE ICMLCN 2025'
-  },
-  {
-    year: '2025',
-    title: 'Towards channel foundation models (CFMs): Motivations, methodologies and opportunities',
-    authors: 'J. Jiang, Y. Gao, X. Wu, S. Xu',
-    venue: 'arXiv:2507.13637'
-  },
-  {
-    year: '2025',
-    title: 'Enhanced fingerprint-based positioning with practical imperfections: Deep learning-based approaches',
-    authors: 'S. Xu, J. Jiang, W. Yu, Y. Gao, G. Pan, S. Mu, Z. Ai, Y. Gao, P. Jiang, C.-X. Wang',
-    venue: 'IEEE Wireless Communications'
-  },
-  {
-    year: '2026',
-    title: 'CSI-MAE: A masked autoencoder-based channel foundation model',
-    authors: 'J. Jiang, X. Ruan, S. Xu',
-    venue: 'arXiv:2601.03789'
-  },
-  {
-    year: '2025',
-    title: 'MTCA: Multi-task channel analysis for wireless communication',
-    authors: 'J. Jiang, W. Yu, Y. Gao, S. Xu',
-    venue: 'IEEE VTC2025-Fall'
-  }
+  { year: '2026', title: 'CSI-MAE: A Masked Autoencoder-Based Channel Foundation Model', authors: 'J. Jiang, X. Ruan, S. Xu', venue: 'arXiv:2601.03789', paper: 'https://arxiv.org/abs/2601.03789', code: 'https://github.com/great-ISAC' },
+  { year: '2025', title: 'A MIMO Wireless Channel Foundation Model via CIR-CSI Consistency', authors: 'J. Jiang, W. Yu, Y. Li, Y. Gao, S. Xu', venue: 'IEEE ICMLCN 2025', paper: 'https://doi.org/10.1109/ICMLCN64995.2025.11140262', code: 'https://github.com/great-ISAC' },
+  { year: '2025', title: 'Towards Channel Foundation Models (CFMs): Motivations, Methodologies and Opportunities', authors: 'J. Jiang, Y. Gao, X. Wu, S. Xu', venue: 'arXiv:2507.13637', paper: 'https://arxiv.org/abs/2507.13637', code: 'https://github.com/great-ISAC' },
+  { year: '2025', title: 'Enhanced Fingerprint-Based Positioning With Practical Imperfections: Deep Learning-Based Approaches', authors: 'S. Xu, J. Jiang, W. Yu, Y. Gao, G. Pan, S. Mu, Z. Ai, Y. Gao, P. Jiang, C.-X. Wang', venue: 'IEEE Wireless Communications', paper: 'https://doi.org/10.1109/MWC.2025.3600205', code: 'https://github.com/great-ISAC' },
+  { year: '2025', title: 'MTCA: Multi-Task Channel Analysis for Wireless Communication', authors: 'J. Jiang, W. Yu, Y. Gao, S. Xu', venue: 'IEEE VTC2025-Fall', paper: 'https://doi.org/10.1109/VTC2025-Fall65116.2025.11310525', code: 'https://github.com/great-ISAC' }
 ]
