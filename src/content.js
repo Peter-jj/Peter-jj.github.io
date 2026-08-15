@@ -81,7 +81,7 @@ export const publications = [
     authors: 'J. Jiang, X. Ruan, S. Xu',
     venue: 'arXiv:2601.03789',
     paper: 'https://arxiv.org/abs/2601.03789',
-    code: 'https://github.com/GREAT-ISAC/CSI-MAE'
+    resource: { url: 'https://github.com/GREAT-ISAC/CSI-MAE' }
   },
   {
     year: '2025',
@@ -89,14 +89,15 @@ export const publications = [
     authors: 'J. Jiang, W. Yu, Y. Li, Y. Gao, S. Xu',
     venue: 'IEEE ICMLCN 2025',
     paper: 'https://doi.org/10.1109/ICMLCN64995.2025.11140262',
-    code: 'https://github.com/GREAT-ISAC/CSI-CLIP'
+    resource: { url: 'https://github.com/GREAT-ISAC/CSI-CLIP' }
   },
   {
     year: '2025',
     title: 'Towards Channel Foundation Models (CFMs): Motivations, Methodologies and Opportunities',
     authors: 'J. Jiang, Y. Gao, X. Wu, S. Xu',
     venue: 'arXiv:2507.13637',
-    paper: 'https://arxiv.org/abs/2507.13637'
+    paper: 'https://arxiv.org/abs/2507.13637',
+    resource: { url: 'https://github.com/GREAT-ISAC/Awesome-Channel-Foundation-Models', label: 'Awesome' }
   },
   {
     year: '2025',
