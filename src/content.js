@@ -1,6 +1,6 @@
 export const profile = {
   avatar: './images/jun-jiang.webp',
-  degree: 'PhD Candidate in Intelligent Communication Systems',
+  degree: 'PhD Candidate',
   institution: 'Xi’an Jiaotong-Liverpool University',
   department: 'School of Advanced Technology',
   lab: 'GREAT Lab',
