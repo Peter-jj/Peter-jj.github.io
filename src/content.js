@@ -1,14 +1,23 @@
 export const profile = {
   avatar: './images/jun-jiang.webp',
+  degree: 'PhD Candidate in Intelligent Communication Systems',
   institution: 'Xi’an Jiaotong-Liverpool University',
+  department: 'School of Advanced Technology',
+  supervisor: 'Dr. Songge Xu',
+  lab: 'GREAT Lab',
+  location: 'Suzhou, China',
   email: 'jun.jiang25@student.xjtlu.edu.cn',
   scholar: 'https://scholar.google.com/citations?user=rMBZtyoAAAAJ&hl=en',
-  lab: 'https://xiongsongge.github.io/great-lab-preview/#/',
-  github: 'https://github.com/GREAT-ISAC'
+  lab_url: 'https://xiongsongge.github.io/great-lab-preview/#/',
+  github: 'https://github.com/GREAT-ISAC',
+  education: [
+    { degree: 'M.Sc. in Telecommunications Engineering', detail: 'Xidian University, 2023', time: '2020 – 2023' },
+    { degree: 'B.Eng. in Communication Engineering', detail: 'Chang’an University, 2020', time: '2016 – 2020' }
+  ]
 }
 
 const reviewerItems = [
-  { short: 'IEEE ICC', name: 'IEEE International Conference on Communications (ICC)', url: 'https://icc2026.ieee-icc.org/' },
+  { short: 'IEEE ICC 2026', name: 'IEEE International Conference on Communications (ICC)', url: 'https://icc2026.ieee-icc.org/' },
   { short: 'IEEE TWC', name: 'IEEE Transactions on Wireless Communications (TWC)', url: 'https://www.comsoc.org/publications/journals/ieee-twc' },
   { short: 'IEEE JSTSP', name: 'IEEE Journal of Selected Topics in Signal Processing (JSTSP)', url: 'https://signalprocessingsociety.org/publications-resources/ieee-journal-selected-topics-signal-processing' }
 ]
@@ -17,59 +26,63 @@ export const content = {
   en: {
     name: 'Jun Jiang',
     nav: ['About', 'Research', 'Publications', 'Contact'],
-    role: 'Wireless Intelligence · Channel Foundation Models',
-    affiliation: 'Xi’an Jiaotong-Liverpool University',
-    intro: 'Developing generalizable intelligence for wireless communication and sensing.',
-    bio: 'Research spans channel foundation models, MIMO channel learning, integrated sensing and communication, wireless positioning, and AI-native RAN.',
-    profileTitle: 'Research focus',
-    profileItems: ['Channel foundation models', 'MIMO channel intelligence', 'Integrated sensing & communication'],
+    role: 'Researcher · Wireless Intelligence · Channel Foundation Models',
+    intro: 'I study how channel representations can be learned once, and reused across tasks, scenarios, and signal domains.',
+    bio: 'I am a PhD candidate at Xi’an Jiaotong-Liverpool University, supervised by Dr. Songge Xu. My current work focuses on channel foundation models, MIMO channel learning, integrated sensing and communication, and AI-native RAN for future networks.',
+    profileTitle: 'About',
+    profileItems: ['Channel foundation models', 'MIMO channel learning', 'Integrated sensing & communication'],
+    affiliation: profile.institution,
     researchEyebrow: 'Research',
-    researchTitle: 'Reusable representations for intelligent wireless systems.',
-    researchLead: 'Learning transferable channel representations that connect wireless data with communication and sensing tasks.',
+    researchTitle: 'Working on channel foundations that go beyond a single dataset or task.',
+    researchLead: 'Most wireless AI today is trained per scenario. I want representations that are robust enough to transfer across frequency bands, array sizes, mobility patterns, and downstream tasks — without full retraining.',
     researchAreas: [
-      { title: 'Channel foundation models', text: 'Self-supervised pre-training for transferable channel representations.' },
-      { title: 'Channel modeling & extrapolation', text: 'Prediction and reconstruction of MIMO and time-varying channels.' },
-      { title: 'AI-native 6G systems', text: 'Unified learning across communication, sensing, positioning, and resource control.' }
+      { title: 'Channel foundation models', text: 'Self-supervised pre-training objectives that learn reusable channel structure from large-scale CSI datasets.' },
+      { title: 'Channel modeling & extrapolation', text: 'Prediction, reconstruction, and cross-domain generalization for MIMO and time-varying channels.' },
+      { title: 'AI-native 6G systems', text: 'Joint learning of communication, sensing, positioning, and resource control inside a unified model.' }
     ],
     architectureEyebrow: 'Featured framework',
     architectureTitle: 'A unified framework for channel foundation models',
-    architectureCaption: 'CFMs learn universal channel representations from heterogeneous data and adapt them to task-specific datasets and heads.',
+    architectureCaption: 'CFMs learn universal channel representations from heterogeneous data and adapt them to downstream heads. The figure below summarizes the pre-training and task adaptation pipeline from our survey paper.',
     architectureAlt: 'Framework of channel foundation model pre-training and downstream task adaptation',
-    viewPaper: 'View paper',
-    scholar: 'Google Scholar', lab: 'GREAT Lab', github: 'GREAT Wireless AI',
-    publicationsEyebrow: 'Publications', publicationsTitle: 'Selected work', viewOnScholar: 'All publications',
+    viewPaper: 'Read the survey',
+    scholar: 'Google Scholar', lab: 'GREAT Lab', github: 'GitHub',
+    publicationsEyebrow: 'Publications', publicationsTitle: 'Selected papers', viewOnScholar: 'Full list on Scholar',
     paper: 'Paper', code: 'Code',
     serviceTitle: 'Peer review', reviewerItems,
-    contactEyebrow: 'Contact', contactTitle: 'Research and collaboration', email: 'Email',
+    contactEyebrow: 'Contact', contactTitle: 'Open for collaboration',
+    contactLead: 'If you work on channel modeling, foundation models for wireless, or integrated sensing and communication, feel free to reach out.',
+    email: 'Email',
     footer: 'Jun Jiang · Wireless Intelligence', menu: 'Open navigation', close: 'Close navigation'
   },
   zh: {
     name: '蒋骏',
     nav: ['关于', '研究', '论文', '联系'],
-    role: '无线智能 · 信道基础模型',
-    affiliation: '西交利物浦大学',
-    intro: '面向无线通信与感知，构建具有泛化能力的智能模型。',
-    bio: '研究聚焦信道基础模型、MIMO 信道学习、通信感知一体化、无线定位与 AI 原生 RAN。',
-    profileTitle: '研究重点',
-    profileItems: ['信道基础模型', 'MIMO 信道智能', '通信感知一体化'],
+    role: '研究者 · 无线智能 · 信道基础模型',
+    intro: '我在研究"一次学习、多任务复用"的信道表征：跨场景、跨频段、跨任务都能用。',
+    bio: '西交利物浦大学智能通信系统方向在读博士生，导师为徐松阁老师。近期工作集中在信道基础模型、MIMO 信道学习、通信感知一体化，以及面向未来网络的 AI 原生 RAN。',
+    profileTitle: '关于',
+    profileItems: ['信道基础模型', 'MIMO 信道学习', '通信感知一体化'],
+    affiliation: profile.institution,
     researchEyebrow: '研究',
-    researchTitle: '面向智能无线系统的可复用表征。',
-    researchLead: '学习可迁移的信道表征，连接无线数据与通信、感知任务。',
+    researchTitle: '希望做出能跨数据集、跨任务迁移的信道基础能力。',
+    researchLead: '今天大多数无线 AI 都依赖单一场景重训。我希望信道表征能在频段、阵列规模、移动模式、下游任务之间稳定迁移，而不必每次重新训练一套模型。',
     researchAreas: [
-      { title: '信道基础模型', text: '通过自监督预训练获得可迁移的信道表征。' },
-      { title: '信道建模与外推', text: '面向 MIMO 与时变信道的预测和重建。' },
-      { title: 'AI 原生 6G 系统', text: '统一学习通信、感知、定位与资源控制。' }
+      { title: '信道基础模型', text: '从大规模 CSI 数据出发，设计自监督预训练目标，让模型学到可复用的信道结构。' },
+      { title: '信道建模与外推', text: '面向 MIMO 和时变信道的预测、重建与跨域泛化。' },
+      { title: 'AI 原生 6G 系统', text: '在统一建模框架下做通信、感知、定位与资源控制的联合学习。' }
     ],
     architectureEyebrow: '代表框架',
     architectureTitle: '信道基础模型统一框架',
-    architectureCaption: 'CFM 从异构信道数据中学习通用表征，并适配特定任务的数据集与任务头。',
+    architectureCaption: '信道基础模型从异构数据中学习通用表征，再适配到下游任务头。下图总结了我们 survey 里提出的预训练与任务适配流程。',
     architectureAlt: '信道基础模型预训练与下游任务适配框架图',
-    viewPaper: '查看论文',
-    scholar: 'Google Scholar', lab: 'GREAT 实验室', github: 'GREAT Wireless AI',
-    publicationsEyebrow: '论文', publicationsTitle: '代表成果', viewOnScholar: '全部论文',
+    viewPaper: '阅读 Survey',
+    scholar: 'Google Scholar', lab: 'GREAT 实验室', github: 'GitHub',
+    publicationsEyebrow: '论文', publicationsTitle: '代表论文', viewOnScholar: '在 Scholar 看完整列表',
     paper: '论文', code: '代码',
     serviceTitle: '审稿经历', reviewerItems,
-    contactEyebrow: '联系', contactTitle: '研究与合作', email: '邮箱',
+    contactEyebrow: '联系', contactTitle: '欢迎合作',
+    contactLead: '如果你的工作涉及信道建模、无线基础模型或通信感知一体化，欢迎邮件联系。',
+    email: '邮箱',
     footer: '蒋骏 · 无线智能', menu: '打开导航', close: '关闭导航'
   }
 }
