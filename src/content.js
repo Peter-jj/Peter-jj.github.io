@@ -3,17 +3,12 @@ export const profile = {
   degree: 'PhD Candidate in Intelligent Communication Systems',
   institution: 'Xi’an Jiaotong-Liverpool University',
   department: 'School of Advanced Technology',
-  supervisor: 'Dr. Songge Xu',
   lab: 'GREAT Lab',
   location: 'Suzhou, China',
   email: 'jun.jiang25@student.xjtlu.edu.cn',
   scholar: 'https://scholar.google.com/citations?user=rMBZtyoAAAAJ&hl=en',
   lab_url: 'https://xiongsongge.github.io/great-lab-preview/#/',
-  github: 'https://github.com/GREAT-ISAC',
-  education: [
-    { degree: 'M.Sc. in Telecommunications Engineering', detail: 'Xidian University, 2023', time: '2020 – 2023' },
-    { degree: 'B.Eng. in Communication Engineering', detail: 'Chang’an University, 2020', time: '2016 – 2020' }
-  ]
+  github: 'https://github.com/GREAT-ISAC'
 }
 
 const reviewerItems = [
@@ -28,7 +23,7 @@ export const content = {
     nav: ['About', 'Research', 'Publications', 'Contact'],
     role: 'Researcher · Wireless Intelligence · Channel Foundation Models',
     intro: 'I study how channel representations can be learned once, and reused across tasks, scenarios, and signal domains.',
-    bio: 'I am a PhD candidate at Xi’an Jiaotong-Liverpool University, supervised by Dr. Songge Xu. My current work focuses on channel foundation models, MIMO channel learning, integrated sensing and communication, and AI-native RAN for future networks.',
+    bio: 'I am a PhD candidate at Xi’an Jiaotong-Liverpool University. My current work focuses on channel foundation models, MIMO channel learning, integrated sensing and communication, and AI-native RAN for future networks.',
     profileTitle: 'About',
     profileItems: ['Channel foundation models', 'MIMO channel learning', 'Integrated sensing & communication'],
     affiliation: profile.institution,
@@ -59,7 +54,7 @@ export const content = {
     nav: ['关于', '研究', '论文', '联系'],
     role: '研究者 · 无线智能 · 信道基础模型',
     intro: '我在研究"一次学习、多任务复用"的信道表征：跨场景、跨频段、跨任务都能用。',
-    bio: '西交利物浦大学智能通信系统方向在读博士生，导师为徐松阁老师。近期工作集中在信道基础模型、MIMO 信道学习、通信感知一体化，以及面向未来网络的 AI 原生 RAN。',
+    bio: '西交利物浦大学智能通信系统方向在读博士生。近期工作集中在信道基础模型、MIMO 信道学习、通信感知一体化，以及面向未来网络的 AI 原生 RAN。',
     profileTitle: '关于',
     profileItems: ['信道基础模型', 'MIMO 信道学习', '通信感知一体化'],
     affiliation: profile.institution,

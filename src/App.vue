@@ -1,6 +1,6 @@
 <script setup>
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
-import { ArrowRight, Building2, ExternalLink, Github, GraduationCap, Languages, Mail, MapPin, Menu, User, X } from 'lucide-vue-next'
+import { ArrowRight, Building2, ExternalLink, Github, GraduationCap, Languages, Mail, MapPin, Menu, X } from 'lucide-vue-next'
 import { content, profile, publications } from './content'
 
 const language = ref('en')
@@ -72,20 +72,10 @@ function toggleLanguage() {
           <p class="profile-name">{{ t.name }}</p>
           <p class="profile-role">{{ profile.degree }}</p>
           <ul class="profile-meta">
-            <li><User :size="15" /><span>{{ profile.supervisor }}</span></li>
             <li><Building2 :size="15" /><span>{{ profile.department }}<br />{{ profile.institution }}</span></li>
             <li><MapPin :size="15" /><span>{{ profile.location }}</span></li>
             <li><Mail :size="15" /><span>{{ profile.email }}</span></li>
           </ul>
-          <div class="profile-education">
-            <p>{{ language === 'en' ? 'Education' : '教育背景' }}</p>
-            <ol>
-              <li v-for="entry in profile.education" :key="entry.degree">
-                <strong>{{ entry.degree }}</strong>
-                <span>{{ entry.detail }}</span>
-              </li>
-            </ol>
-          </div>
           <div class="profile-service">
             <p>{{ t.serviceTitle }}</p>
             <div class="service-tags"><a v-for="item in t.reviewerItems" :key="item.name" :href="item.url" target="_blank" rel="noreferrer">{{ item.short }}</a></div>
