@@ -15,16 +15,16 @@ export const copy = {
     themes: [
       {
         title: '(Wireless) channel foundation models',
-        text: 'A pretrained channel model can be adapted for tasks such as positioning and beam prediction in new radio environments.',
+        text: 'I pretrain models on large wireless channel datasets to learn representations that transfer across propagation environments, system configurations, and downstream tasks.',
         reading: [['clip', 'CSI-CLIP'], ['bench', 'CFM-Bench']]
       },
       {
         title: 'AI-RAN',
-        text: 'My AI-RAN work explores how base stations can run radio processing and AI applications on shared hardware.'
+        text: 'I built an NVIDIA Aerial testbed to replace selected physical-layer functions with learned algorithms and deploy AI and RAN workloads together for embodied AI applications.'
       },
       {
         title: 'Low-altitude ISAC',
-        text: 'The same radio signals that connect a drone to the network can also help locate it.'
+        text: 'My work on low-altitude sensing combines multimodal observations to identify non-cooperative drones and uses retrieval-augmented methods to estimate their positions.'
       }
     ],
     serviceHeading: 'Academic service', journalReview: 'Journal and magazine reviewer', conferenceReview: 'Conference reviewer',
@@ -41,16 +41,16 @@ export const copy = {
     themes: [
       {
         title: '（无线）信道基础模型',
-        text: '预训练信道模型可以迁移到新的无线环境，用于定位、波束预测等任务。',
+        text: '我利用大规模无线信道数据预训练模型，学习可跨场景、跨配置、跨任务复用的信道表征。',
         reading: [['clip', 'CSI-CLIP'], ['bench', 'CFM-Bench']]
       },
       {
         title: 'AI-RAN',
-        text: '我关注基站如何利用同一套硬件运行无线信号处理任务和 AI 应用。'
+        text: '我搭建了 NVIDIA Aerial 实验平台，用 AI 算法替代部分物理层处理模块，并面向具身智能应用协同部署 AI 与 RAN 工作负载。'
       },
       {
         title: '低空通感',
-        text: '连接无人机与网络的无线信号，也可以用来估计无人机的位置。'
+        text: '针对非合作无人机，我融合多模态观测进行识别，并利用检索增强方法估计其位置。'
       }
     ],
     serviceHeading: '学术服务', journalReview: '期刊审稿人', conferenceReview: '会议审稿人',
