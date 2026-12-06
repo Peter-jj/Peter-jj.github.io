@@ -10,21 +10,21 @@ export const copy = {
   en: {
     name: 'Jun Jiang', otherName: '蒋骏', nav: { profile: 'Profile', publications: 'Publications', service: 'Service' },
     advisorLead: 'I am a PhD student advised by ', advisorName: 'Professor Shugong Xu', period: '.',
-    interests: 'My research focuses on wireless channel foundation models, AI-RAN, and integrated sensing and communication at low altitudes.',
+    interests: 'My research focuses on (wireless) channel foundation models, AI-RAN, and integrated sensing and communication at low altitudes.',
     themesHeading: 'Research themes',
     themes: [
       {
-        title: 'Wireless channel foundation models',
-        text: 'I study how pretrained channel models can adapt to new wireless environments and tasks.',
+        title: '(Wireless) channel foundation models',
+        text: 'A pretrained channel model can be adapted for tasks such as positioning and beam prediction in new radio environments.',
         reading: [['clip', 'CSI-CLIP'], ['bench', 'CFM-Bench']]
       },
       {
         title: 'AI-RAN',
-        text: 'I study how radio access networks can share computing resources with AI applications.'
+        text: 'My AI-RAN work explores how base stations can run radio processing and AI applications on shared hardware.'
       },
       {
         title: 'Low-altitude ISAC',
-        text: 'I study how wireless networks can communicate with drones and sense their location.'
+        text: 'The same radio signals that connect a drone to the network can also help locate it.'
       }
     ],
     serviceHeading: 'Academic service', journalReview: 'Journal and magazine reviewer', conferenceReview: 'Conference reviewer',
@@ -36,21 +36,21 @@ export const copy = {
   zh: {
     name: '蒋骏', otherName: 'Jun Jiang', nav: { profile: '简介', publications: '学术论文', service: '学术服务' },
     advisorLead: '我是一名博士研究生，师从', advisorName: '徐树公教授', period: '。',
-    interests: '我的研究方向包括无线信道基础模型、AI-RAN 和低空通感。',
+    interests: '我的研究方向包括（无线）信道基础模型、AI-RAN 和低空通感。',
     themesHeading: '研究方向',
     themes: [
       {
-        title: '无线信道基础模型',
-        text: '我研究如何将预训练的信道模型用于新的无线环境和任务。',
+        title: '（无线）信道基础模型',
+        text: '预训练信道模型可以迁移到新的无线环境，用于定位、波束预测等任务。',
         reading: [['clip', 'CSI-CLIP'], ['bench', 'CFM-Bench']]
       },
       {
         title: 'AI-RAN',
-        text: '我研究无线接入网如何与 AI 应用共享计算资源。'
+        text: '我关注基站如何利用同一套硬件运行无线信号处理任务和 AI 应用。'
       },
       {
         title: '低空通感',
-        text: '我研究无线网络如何在与无人机通信的同时感知其位置。'
+        text: '连接无人机与网络的无线信号，也可以用来估计无人机的位置。'
       }
     ],
     serviceHeading: '学术服务', journalReview: '期刊审稿人', conferenceReview: '会议审稿人',
