@@ -1,3 +1,5 @@
+const cfmSurveyUrl = 'https://arxiv.org/abs/2507.13637'
+
 export const profile = {
   email: 'Jun.Jiang25@student.xjtlu.edu.cn',
   advisor: 'https://www.xjtlu.edu.cn/en/research/suzhou-key-lab/laboratory-of-cognitive-computation-and-applied-technology/research-team#:~:text=Professor%20Shugong%20Xu',
@@ -15,16 +17,16 @@ export const copy = {
     themes: [
       {
         title: '(Wireless) channel foundation models',
-        text: 'I pretrain models on large wireless channel datasets to learn representations that transfer across propagation environments, system configurations, and downstream tasks.',
-        reading: [['clip', 'CSI-CLIP'], ['bench', 'CFM-Bench']]
+        text: 'Pretraining on large-scale wireless channel data to learn representations that transfer across propagation environments, system configurations, and downstream tasks.',
+        reading: [['clip', 'CSI-CLIP'], ['bench', 'CFM-Bench'], ['survey', 'Towards CFMs (survey)', cfmSurveyUrl]]
       },
       {
         title: 'AI-RAN',
-        text: 'I built an NVIDIA Aerial testbed to replace selected physical-layer functions with learned algorithms and deploy AI and RAN workloads together for embodied AI applications.'
+        text: 'Deploying learned physical-layer algorithms on an NVIDIA Aerial testbed and running AI and RAN workloads together for embodied AI applications.'
       },
       {
         title: 'Low-altitude ISAC',
-        text: 'My work on low-altitude sensing combines multimodal observations to identify non-cooperative drones and uses retrieval-augmented methods to estimate their positions.'
+        text: 'Identifying non-cooperative drones from multimodal observations and estimating their positions with retrieval-augmented methods.'
       }
     ],
     serviceHeading: 'Academic service', journalReview: 'Journal and magazine reviewer', conferenceReview: 'Conference reviewer',
@@ -41,16 +43,16 @@ export const copy = {
     themes: [
       {
         title: '（无线）信道基础模型',
-        text: '我利用大规模无线信道数据预训练模型，学习可跨场景、跨配置、跨任务复用的信道表征。',
-        reading: [['clip', 'CSI-CLIP'], ['bench', 'CFM-Bench']]
+        text: '利用大规模无线信道数据预训练模型，学习可跨场景、跨配置、跨任务复用的信道表征。',
+        reading: [['clip', 'CSI-CLIP'], ['bench', 'CFM-Bench'], ['survey', 'Towards CFMs（综述）', cfmSurveyUrl]]
       },
       {
         title: 'AI-RAN',
-        text: '我搭建了 NVIDIA Aerial 实验平台，用 AI 算法替代部分物理层处理模块，并面向具身智能应用协同部署 AI 与 RAN 工作负载。'
+        text: '搭建 NVIDIA Aerial 实验平台，用 AI 算法替代部分物理层处理模块，并面向具身智能应用协同部署 AI 与 RAN 工作负载。'
       },
       {
         title: '低空通感',
-        text: '针对非合作无人机，我融合多模态观测进行识别，并利用检索增强方法估计其位置。'
+        text: '融合多模态观测识别非合作无人机，并利用检索增强方法估计其位置。'
       }
     ],
     serviceHeading: '学术服务', journalReview: '期刊审稿人', conferenceReview: '会议审稿人',
@@ -67,7 +69,7 @@ export const papers = [
     citation: { count: 30, source: 'https://openalex.org/W4416834007' },
     title: 'Towards Channel Foundation Models (CFMs): Motivations, Methodologies and Opportunities',
     authors: 'J. Jiang, Y. Gao, X. Wu, S. Xu',
-    links: [['preprint', 'https://arxiv.org/abs/2507.13637'], ['collection', 'https://github.com/GREAT-ISAC/Awesome-Channel-Foundation-Models']]
+    links: [['preprint', cfmSurveyUrl], ['collection', 'https://github.com/GREAT-ISAC/Awesome-Channel-Foundation-Models']]
   },
   {
     id: 'bench', group: 'preprints', venue: 'arXiv',

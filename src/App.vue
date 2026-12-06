@@ -80,8 +80,8 @@ onUnmounted(() => {
               <h3>{{ theme.title }}</h3>
               <p>{{ theme.text }}</p>
               <ul v-if="theme.reading?.length" class="theme-papers">
-                <li v-for="[id, label] in theme.reading" :key="id">
-                  <a :href="pageHref('publications') + '#' + id">{{ label }}</a>
+                <li v-for="[id, label, url] in theme.reading" :key="id">
+                  <a :href="url || pageHref('publications') + '#' + id" :target="url ? '_blank' : undefined" :rel="url ? 'noreferrer' : undefined">{{ label }}</a>
                 </li>
               </ul>
             </article>
